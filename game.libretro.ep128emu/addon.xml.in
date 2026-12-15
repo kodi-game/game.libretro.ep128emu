@@ -25,6 +25,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Enterprise - 64/128 (ep128emu)</summary>
 		<summary lang="cs_CZ">Enterprise - 64/128 (ep128emu)</summary>
 		<summary lang="da_DK">Enterprise - 64/128 (ep128emu)</summary>
 		<summary lang="en_GB">Enterprise - 64/128 (ep128emu)</summary>
@@ -34,6 +35,7 @@
 		<summary lang="ru_RU">Enterprise — 64/128 (ep128emu)</summary>
 		<summary lang="sv_SE">Enterprise - 64/128 (ep128emu)</summary>
 		<summary lang="zh_CN">Enterprise - 64/128 (ep128emu)</summary>
+		<description lang="ca_ES">ep128emu és un emulador portable dels ordinadors Enterprise 64/128, ZX Spectrum 48/128 i Amstrad CPC 464/664/6128.</description>
 		<description lang="cs_CZ">ep128emu je přenositelný emulátor počítačů Enterprise 64/128, ZX Spectrum 48/128 a Amstrad CPC 464/664/6128.</description>
 		<description lang="da_DK">ep128emu er en bærbar emulator af Enterprise 64/128, ZX Spectrum 48/128 og Amstrad CPC 464/664/6128 computere.</description>
 		<description lang="de_DE">ep128emu ist ein portabler Emulator für die Computer Enterprise 64/128, ZX Spectrum 48/128 und Amstrad CPC 464/664/6128.</description>
