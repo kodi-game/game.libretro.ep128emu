@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.ep128emu\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2023-01-19 01:45i\n"
-"PO-Revision-Date: 2026-12-18 11:36+0000\n"
+"PO-Revision-Date: 2026-12-18 18:06+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-ep128emu/es_es/>\n"
 "Language: es_es\n"
@@ -27,51 +27,51 @@ msgstr "ep128emu es un emulador portátil de los ordenadores Enterprise 64/128, 
 
 msgctxt "#30001"
 msgid "Main thread wait (ms)"
-msgstr "Espera del Hilo Principal (ms)"
+msgstr "Espera del hilo principal (ms)"
 
 msgctxt "#30002"
 msgid "High sound quality"
-msgstr "Sonido de Alta Calidad"
+msgstr "Sonido de alta calidad"
 
 msgctxt "#30003"
 msgid "Use accelerated SW framebuffer"
-msgstr "Utilizar SW Framebuffer Acelerado"
+msgstr "Usar framebuffer SW acelerado"
 
 msgctxt "#30004"
 msgid "Enable resolution changes (requires restart)"
-msgstr "Activar Cambios de Resolución (requiere reinicio)"
+msgstr "Activar cambios de resolución (requiere reinicio)"
 
 msgctxt "#30005"
 msgid "Border lines to keep when zooming in"
-msgstr "Líneas de Borde a Mantener al Acercar"
+msgstr "Líneas de borde a conservar al ampliar"
 
 msgctxt "#30006"
 msgid "System ROM version (Enterprise only)"
-msgstr "Versión ROM del Sistema (sólo enterprise)"
+msgstr "Versión de la ROM del sistema (solo Enterprise)"
 
 msgctxt "#30007"
 msgid "Player 1 Zoom button"
-msgstr "Jugador 1 Botón de Zoom"
+msgstr "Botón de Zoom del Jugador 1"
 
 msgctxt "#30008"
 msgid "Player 1 Info button"
-msgstr "Jugador 1 Botón de Info"
+msgstr "Botón de Info del Jugador 1"
 
 msgctxt "#30009"
 msgid "Player 1 Autofire for button"
-msgstr "Jugador 1 Botón de Disparo Automático"
+msgstr "Disparo automático para el botón del Jugador 1"
 
 msgctxt "#30010"
 msgid "Player 1 Autofire repeat delay"
-msgstr "Jugador 1 Retardo en la Repetición del Disparo Automático"
+msgstr "Retardo de repetición del disparo automático del Jugador 1"
 
 msgctxt "#30011"
 msgid "Player 1 button for intelligent zoom function."
-msgstr ""
+msgstr "Botón del Jugador 1 para la función de zoom inteligente."
 
 msgctxt "#30012"
 msgid "R3"
-msgstr ""
+msgstr "R3"
 
 msgctxt "#30013"
 msgid "Start"
@@ -79,95 +79,95 @@ msgstr "Start"
 
 msgctxt "#30014"
 msgid "Select"
-msgstr ""
+msgstr "Select"
 
 msgctxt "#30015"
 msgid "X"
-msgstr ""
+msgstr "X"
 
 msgctxt "#30016"
 msgid "Y"
-msgstr ""
+msgstr "Y"
 
 msgctxt "#30017"
 msgid "A"
-msgstr ""
+msgstr "A"
 
 msgctxt "#30018"
 msgid "B"
-msgstr ""
+msgstr "B"
 
 msgctxt "#30019"
 msgid "L"
-msgstr ""
+msgstr "L"
 
 msgctxt "#30020"
 msgid "R"
-msgstr ""
+msgstr "R"
 
 msgctxt "#30021"
 msgid "L2"
-msgstr ""
+msgstr "L2"
 
 msgctxt "#30022"
 msgid "R2"
-msgstr ""
+msgstr "R2"
 
 msgctxt "#30023"
 msgid "L3"
-msgstr ""
+msgstr "L3"
 
 msgctxt "#30024"
 msgid "Player 1 button for quick layout information."
-msgstr ""
+msgstr "Botón del Jugador 1 para la información rápida de la distribución."
 
 msgctxt "#30025"
 msgid "Autofire for this button (hold button to simulate quick presses and releases)."
-msgstr ""
+msgstr "Disparo automático para este botón (mantener el botón pulsado para simular pulsaciones y liberaciones rápidas)."
 
 msgctxt "#30026"
 msgid "None"
-msgstr ""
+msgstr "Ninguno"
 
 msgctxt "#30027"
 msgid "Autofire speed (frames)."
-msgstr ""
+msgstr "Velocidad del disparo automático (fotogramas)."
 
 msgctxt "#30028"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30029"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30030"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30031"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30032"
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgctxt "#30033"
 msgid "Latency"
-msgstr ""
+msgstr "Latencia"
 
 msgctxt "#30034"
 msgid "Configure options related to emulation performance."
-msgstr ""
+msgstr "Configura las opciones relacionadas con el rendimiento de la emulación."
 
 msgctxt "#30035"
 msgid "Forced sleep in main emulation loop, 0 means no sleep."
-msgstr ""
+msgstr "Pausa forzada en el bucle principal de emulación; 0 significa sin pausa."
 
 msgctxt "#30036"
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgctxt "#30037"
 msgid "5"
@@ -175,55 +175,55 @@ msgstr "5"
 
 msgctxt "#30038"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30039"
 msgid "High quality conversion for sound output."
-msgstr ""
+msgstr "Conversión de alta calidad para la salida de sonido."
 
 msgctxt "#30040"
 msgid "Off"
-msgstr ""
+msgstr "Apagado"
 
 msgctxt "#30041"
 msgid "On"
-msgstr ""
+msgstr "Encendido"
 
 msgctxt "#30042"
 msgid "Use accelerated software framebuffer for rendering. Slightly higher performance, may crash in interlaced mode."
-msgstr ""
+msgstr "Usa un framebuffer por software acelerado para el renderizado. Rendimiento ligeramente superior; puede colgarse en modo entrelazado."
 
 msgctxt "#30043"
 msgid "Advanced"
-msgstr ""
+msgstr "Avanzado"
 
 msgctxt "#30044"
 msgid "Options affecting emulation accuracy and enhancements."
-msgstr ""
+msgstr "Opciones que afectan a la precisión de la emulación y a las mejoras."
 
 msgctxt "#30045"
 msgid "Enable intelligent zoom function."
-msgstr ""
+msgstr "Activa la función de zoom inteligente."
 
 msgctxt "#30046"
 msgid "Number of border rows/columns that will remain visible after zooming."
-msgstr ""
+msgstr "Número de filas/columnas de borde que siguen visibles tras ampliar."
 
 msgctxt "#30047"
 msgid "20"
-msgstr ""
+msgstr "20"
 
 msgctxt "#30048"
 msgid "Original or enhanced ROM for Enterprise. Enhanced version has faster memory test."
-msgstr ""
+msgstr "ROM original o mejorada para Enterprise. La versión mejorada tiene una prueba de memoria más rápida."
 
 msgctxt "#30049"
 msgid "Original"
-msgstr ""
+msgstr "Original"
 
 msgctxt "#30050"
 msgid "Enhanced"
-msgstr ""
+msgstr "Mejorada"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
